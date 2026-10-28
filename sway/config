@@ -89,7 +89,10 @@ for_window [app_id="pavucontrol-qt"] {
     move position center
 }
 
-
+for_window [app_id="io.github.maniacx.BudsLink"] {
+    floating enable
+    move position right
+}
 
     # Toggle the current focus between tiling and floating mode
     bindsym $mod+Shift+space floating toggle

@@ -167,7 +167,7 @@
             "car": "",
             "default": ["", "", ""]
         },
-        "on-click": "pavucontrol"
+        "on-click": "flatpak run io.github.maniacx.BudsLink"
     },
     // "custom/media": {
     //     "format": "{icon} {}",
