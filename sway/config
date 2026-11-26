@@ -170,6 +170,8 @@ bindsym $mod+m exec swaymsg exec flatpak run com.spotify.Client
 ### Sublime
 bindsym $mod+i exec swaymsg exec /usr/bin/subl
 
+### Ladybird
+bindsym $mod+o exec swaymsg exec flatpak run org.ladybird.Ladybird
 
 # file manager
 bindsym $mod+n exec /usr/bin/nautilus
